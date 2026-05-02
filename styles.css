@@ -1,0 +1,35 @@
+/* Stile essenziale, leggibile e responsive */
+:root{--bg:#0b1220;--fg:#0f172a;--card:#ffffff;--mut:#475569;--acc:#16a34a;}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.5 system-ui,Segoe UI,Roboto,Arial;background:#f1f5f9;color:var(--fg)}
+.wrap{max-width:980px;margin:auto;padding:20px}
+.skip{position:absolute;left:-999px;top:auto}
+.skip:focus{left:20px;top:20px;background:#fff;padding:8px 10px;border-radius:8px}
+
+.hero{background:linear-gradient(120deg,var(--bg),#0f2a1a);color:#fff}
+.hero .wrap{padding:44px 20px}
+h1{margin:0 0 10px;font-size:32px;letter-spacing:.2px}
+.lead{margin:0 0 18px;color:#e2e8f0;max-width:60ch}
+
+.btn{display:inline-block;background:var(--acc);color:#fff;
+text-decoration:none;padding:10px 14px;border-radius:12px;font-weight:600}
+.btn:focus,.btn:hover{filter:brightness(.95)}
+
+.card{background:var(--card);border-radius:16px;padding:18px;
+box-shadow:0 6px 18px rgba(15,23,42,.08);margin:18px 0}
+h2{margin:0 0 10px;font-size:20px}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(3,1fr)}
+.pill{border:1px solid #e2e8f0;border-radius:14px;padding:12px}
+.pill h3{margin:0 0 6px;font-size:16px}
+.pill p{margin:0;color:var(--mut)}
+
+.list{margin:0;padding-left:18px}
+.link{color:#0f766e;font-weight:600}
+.link:hover{text-decoration:underline}
+.note{color:var(--mut);margin:10px 0 0}
+.foot{padding:18px 20px;color:var(--mut)}
+
+@media (max-width:720px){
+  h1{font-size:26px}
+  .grid{grid-template-columns:1fr}
+}
